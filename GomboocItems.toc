@@ -1,0 +1,8 @@
+## Interface: 110000
+## Title: GomboocItems
+## Notes: Shows the item ID in the tooltip when hovering items
+## Author: KijeviGombooc
+## Version: 1.0.0
+
+MyAddon_Data.lua
+GomboocItems.lua
